@@ -47,4 +47,4 @@
 
 > 終端機開啟方法: <br>Windows用戶: 輸入`開始+X`來尋找<br>MacOS用戶: 可透過`Command + 空白鍵`並輸入`Terminal`來尋找
 
-`pip instal bs4 Datetime alive-progress`
+`pip install bs4 Datetime alive-progress`
